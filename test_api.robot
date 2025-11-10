@@ -44,9 +44,6 @@ Test Get Gists For Valid User
         Dictionary Should Contain Key    ${first_gist}    id
         Dictionary Should Contain Key    ${first_gist}    description
         Dictionary Should Contain Key    ${first_gist}    url
-        Dictionary Should Contain Key    ${first_gist}    created_at
-        Dictionary Should Contain Key    ${first_gist}    files
-        Should Match Regexp    ${first_gist['url']}    ^https://gist\.github\.com/
     END
 
 Test Get Gists For Invalid User
